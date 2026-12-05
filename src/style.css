@@ -7,11 +7,31 @@ a{color:#FFD60A;text-decoration:none}a:hover{color:#FFE666}
 .btn:hover{transform:translateY(-2px)}
 input:focus,textarea:focus{outline:2px solid #FFD60A;outline-offset:2px}
 @media (max-width:720px){.hide-sm{display:none !important}}
+@media (max-width:960px){.hide-md{display:none !important}}
+@media (max-width:720px){section{padding-top:72px !important;padding-bottom:72px !important}#home>div:last-child{padding:56px 20px 110px !important}section>div{padding-left:20px;padding-right:20px}h2.reveal{margin-bottom:28px !important}.card{padding:22px !important}.dock{bottom:12px !important}.dock a{min-width:58px !important;padding:8px 6px !important}}
+@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,214,10,.55)}80%,100%{box-shadow:0 0 0 10px rgba(255,214,10,0)}}
+.rise{animation:rise 1s cubic-bezier(.16,1,.3,1) both}.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+.marquee{animation:marquee 38s linear infinite}.marquee-wrap:hover .marquee{animation-play-state:paused}
+.spin{transform-origin:160px 160px;animation:spin 48s linear infinite}.ping{animation:ping 2s ease-out infinite}
+.lnk{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .3s}.lnk:hover{background-size:100% 2px}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+.bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.spot{position:absolute;inset:0;background:radial-gradient(560px circle at var(--mx,72%) var(--my,35%),rgba(61,107,255,.18),transparent 60%)}
+.ico{display:inline-block;width:1em;height:1em;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.i-openjdk{--i:url(/icons/openjdk.svg)}.i-javascript{--i:url(/icons/javascript.svg)}.i-typescript{--i:url(/icons/typescript.svg)}.i-python{--i:url(/icons/python.svg)}.i-php{--i:url(/icons/php.svg)}.i-html5{--i:url(/icons/html5.svg)}.i-css{--i:url(/icons/css.svg)}.i-react{--i:url(/icons/react.svg)}.i-nodedotjs{--i:url(/icons/nodedotjs.svg)}.i-laravel{--i:url(/icons/laravel.svg)}.i-bootstrap{--i:url(/icons/bootstrap.svg)}.i-githubactions{--i:url(/icons/githubactions.svg)}.i-github{--i:url(/icons/github.svg)}.i-mysql{--i:url(/icons/mysql.svg)}.i-postman{--i:url(/icons/postman.svg)}.i-androidstudio{--i:url(/icons/androidstudio.svg)}.i-leetcode{--i:url(/icons/leetcode.svg)}.i-codeforces{--i:url(/icons/codeforces.svg)}.i-hackerrank{--i:url(/icons/hackerrank.svg)}.i-quora{--i:url(/icons/quora.svg)}.i-instagram{--i:url(/icons/instagram.svg)}.i-whatsapp{--i:url(/icons/whatsapp.svg)}.i-gmail{--i:url(/icons/gmail.svg)}
+.dots{background-image:radial-gradient(rgba(242,240,234,.1) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%)}
+@keyframes blink{50%{opacity:0}}.caret{display:inline-block;width:10px;height:18px;background:#FFD60A;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.aurora{position:absolute;border-radius:50%;filter:blur(110px);opacity:.32;animation:drift 16s ease-in-out infinite alternate}@keyframes drift{50%{transform:translate(90px,-50px) scale(1.2)}100%{transform:translate(-70px,60px) scale(.9)}}
+.grad-text{background:linear-gradient(90deg,#FFD60A,#FF5A4E,#3D6BFF,#FF5A4E,#FFD60A);background-size:400% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:flow 7s linear infinite}@keyframes flow{to{background-position:400% 0}}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}@keyframes rot{to{--a:360deg}}
+.glow{border:1.5px solid transparent !important;background:linear-gradient(#13161E,#13161E) padding-box,conic-gradient(from var(--a),#FFD60A,#FF5A4E,#3D6BFF,#FFD60A) border-box !important;animation:rot 5s linear infinite}
+.marquee-rev{animation:marquee 44s linear infinite reverse}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none !important;transition:none !important}}
 .tab{background:transparent;color:#A3A8B8;border:0;border-radius:999px;padding:10px 18px;font:inherit;font-size:14px;font-weight:500;cursor:pointer;min-height:44px}
 .tab[aria-selected="true"]{background:#FFD60A;color:#0B0D12;font-weight:600}
-.dock-link{color:#A3A8B8}.dock-link:hover{color:#F2F0EA}
-.dock-link.active{background:#FFD60A;color:#0B0D12}
+.dock-link{color:#A3A8B8}.dock-link:hover{color:#F2F0EA}.dock-link.active{background:#FFD60A;color:#0B0D12}
 [data-cat].is-hidden{display:none !important}
-html{scroll-behavior:smooth}
-section[id]{scroll-margin-top:80px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}}
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:80px}
+::selection{background:#FFD60A;color:#0B0D12}
