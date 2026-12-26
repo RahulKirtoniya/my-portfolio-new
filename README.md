@@ -30,7 +30,7 @@ npm run build   # output goes to dist/
 | --- | --- |
 | Background | `#0B0D12` |
 | Main accent | `#FFD60A` |
-| Second accent | `#3D6BFF` |
+| Second accent | `#2F5DF2` |
 | Small alerts | `#FF5A4E` |
 | Text | `#F2F0EA` |
 

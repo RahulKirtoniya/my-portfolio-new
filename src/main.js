@@ -7,7 +7,7 @@ const items = document.querySelectorAll('#projects [data-cat]');
 tabs.forEach((tab) => {
   tab.addEventListener('click', () => {
     const filter = tab.dataset.filter;
-    tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+    tabs.forEach((t) => t.setAttribute('aria-pressed', String(t === tab)));
     items.forEach((item) => {
       const show = filter === 'all' || item.dataset.cat === filter;
       item.classList.toggle('is-hidden', !show);
