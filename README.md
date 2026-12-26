@@ -22,7 +22,7 @@ npm run build   # output goes to dist/
 - `index.html` all the page content
 - `src/style.css` styles
 - `src/main.js` project filter tabs and the bottom dock highlight
-- `public/` CV and favicon
+- `public/` CV, favicon, icons and the preview image for shared links
 
 ## Colours
 
